@@ -1,10 +1,16 @@
 {
-    "name": "mcp-xrpl",
+    "name": "@iflow-mcp/mcp-xrpl",
     "version": "1.0.0",
     "type": "module",
     "description": "MCP XRPL Wrapper",
+    "bin": {
+        "mcp-xrpl": "./mcp-server/build/index.js"
+    },
     "scripts": {
         "build": "cd mcp-server && npm run build",
         "start": "cd mcp-server && npm start"
-    }
+    },
+    "files": [
+        "mcp-server/build"
+    ]
 }
